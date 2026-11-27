@@ -47,7 +47,7 @@ We do not sell, rent, or trade your personal information, Health Connect records
 ## 5. Data Retention & Account Deletion
 We retain your personal, fitness, hydration, and nutrition data for as long as your account remains active. Deleting an individual meal log, hydration log, or progress photo permanently deletes that record (and any associated image file) from our servers. Local cached step totals can be cleared at any time via **Profile → Settings → Clear Data/Delete Account → Clear All Data**, and signing out immediately stops background step syncing for your account.
 
-You may request access to, correction of, or permanent deletion of your account and all associated records (including check-ins, workouts, meal logs, hydration logs, nutrition and water targets, goals, social connections, class enrollments, progress photos, and meal photos) at any time from the App in your **Profile** tab (**Settings → Clear Data/Delete Account → Delete Account**) or by contacting us at **studio.254@icloud.com**.
+You may request access to, correction of, or permanent deletion of your account and all associated records (including check-ins, workouts, meal logs, hydration logs, nutrition and water targets, goals, social connections, class enrollments, progress photos, and meal photos) at any time from the App in your **Profile** tab (**Settings → Clear Data/Delete Account → Delete Account**) or by contacting us at **support@studio254.app**.
 
 ## 6. Children's Privacy
 Studio254 is not intended for children under the age of 13, and we do not knowingly collect personal information from children under 13.
