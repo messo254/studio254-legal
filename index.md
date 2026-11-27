@@ -57,5 +57,5 @@ We may update this Privacy Policy from time to time. Any updates will be posted 
 
 ## 8. Contact Us
 If you have questions about this Privacy Policy or wish to request account deletion, contact us at:
-- **Email:** studio.254@icloud.com
+- **Email:** support@studio254.app
 - **Business:** Studio254, Nairobi, Kenya
